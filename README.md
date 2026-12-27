@@ -1,51 +1,59 @@
-# SitakoEcoGuard
+<div dir="rtl">
 
-> Live Economy Watchdog, anti-exploit monitor, and staff Audit GUI for TakoMC (Paper 1.20.1).
+# SitakoEcoGuard 🇮🇷
 
-**Version:** `1.0.0` · **Platform:** `Paper 1.20+` · **Java:** `17+` · **Source Files:** `7 main / 1 test`
+> نگهبان زنده اقتصاد سرور، تشخیص اکسپلویت و منوی بازرسی ادمین برای TakoMC (Paper 1.20.1)
+
+**نسخه:** `1.0.0` · **پلتفرم:** `Paper 1.20+` · **جاوا:** `17+` · **فایل‌های سورس:** `7 اصلی / 1 تست`
 
 ---
 
-## How It Works
+## نحوه کارکرد پلاگین
 
-Continuously monitors Vault economy inflows, sudden balance spikes, and suspicious transaction velocity. Alerts staff in real time and exposes an interactive `/ecoaudit` GUI to review flagged players, inspect balance anomalies, and catch dupe/shop exploits early.
+تغییرات ناگهانی پول و جریان تراکنش‌های Vault را به‌صورت زنده پایش می‌کند. در صورت مشاهده رشد غیرعادی موجودی یا مشکوک به باگ دوپ، فوراً به استف هشدار می‌دهد و از طریق منوی `/ecoaudit` امکان بررسی دقیق بازیکنان و تاریخچه مالی را فراهم می‌کند.
 
-## Key Features
+## ویژگی‌های کلیدی
 
-- Real-time Vault balance spike and velocity anomaly detection.
-- Interactive `/ecoaudit` staff review GUI and structured audit log.
-- Configurable alert thresholds and anti-exploit safeguards.
+- پایش لحظه‌ای جهش‌های غیرعادی پول در اقتصاد Vault.
+- منوی بازرسی استف `/ecoaudit` با گزارش‌های دقیق و قابل پیگیری.
+- تنظیمات انعطاف‌پذیر برای آستانه هشدار و جلوگیری از تخریب اقتصاد.
 
-## Commands
+## دستورات (Commands)
 
-| Command | Usage | Description |
+| دستور | نحوه استفاده | توضیح |
 | :--- | :--- | :--- |
 | `/ecoaudit` | `/ecoaudit [alerts|top|shop|supply|player <name>|reload]` | Open the SitakoEcoGuard Economy Audit GUI or inspect alerts and earners |
 
-## Permissions
+## دسترسی‌ها (Permissions)
 
-| Permission Node | Default | Description |
+| نود دسترسی | پیش‌فرض | توضیح |
 | :--- | :---: | :--- |
 | `sitakoecoguard.admin` | `op` | Full access to /ecoaudit GUI and commands |
 | `sitakoecoguard.alerts` | `op` | Receive real-time economy spike alerts in chat |
 | `sitakoecoguard.exempt` | `false` | Exempt player from economy spike alerts |
 
-## Configuration & Integrations
+## تنظیمات و پیش‌نیازها
 
-- SQLite (`data.db` / WAL mode)
-- Vault API
-- Optional integrations: `Vault`, `SitakoShop`, `SitakoEssentials`
-- `config.yml` sections: `monitoring`, `discord`
+- دیتابیس سبک و سریع **SQLite** (حالت WAL)
+- اتصال به **Vault API**
+- ادغام‌های اختیاری: `Vault`، `SitakoShop`، `SitakoEssentials`
+- بخش‌های `config.yml`: `monitoring`، `discord`
 
-## Build & Installation
+## بیلد و نصب (Build & Install)
+
+</div>
 
 ```bash
 mvn clean package
 ```
 
-1. Copy the compiled JAR from `target/` into your server's `plugins/` folder.
-2. Restart the server to generate default configuration files.
+<div dir="rtl">
+
+1. فایل `.jar` ساخته‌شده را از پوشه `target/` به پوشه `plugins/` سرور خود منتقل کنید.
+2. سرور را ری‌استارت کنید تا فایل‌های تنظیمات پیش‌فرض ساخته شوند.
 
 ---
 
-*Part of the **TakoMC / Sitako** custom Minecraft plugin suite.*
+ساخته‌شده با ❤️ توسط **saeed1234** 🇮🇷 — توسعه‌دهنده پلاگین‌های اختصاصی ماینکرفت (**TakoMC / Sitako**)
+
+</div>
