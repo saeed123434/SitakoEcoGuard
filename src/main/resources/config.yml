@@ -1,0 +1,25 @@
+# SitakoEcoGuard Configuration
+monitoring:
+  # How often to sample online players' Vault balances (seconds)
+  check-interval-seconds: 30
+  # Rolling window used to detect rapid balance spikes (minutes)
+  spike-window-minutes: 10
+  # Warning alert threshold within spike-window-minutes
+  warning-gain-threshold: 250000.0
+  # Critical alert threshold within spike-window-minutes
+  critical-gain-threshold: 1000000.0
+  # Hourly sustained gain warning threshold
+  hourly-gain-threshold: 750000.0
+  # Minimum minutes between repeated alerts for the same player
+  alert-cooldown-minutes: 5
+  # Whether OPs are ignored by spike detection (keep false if you want to catch OP abuse/test)
+  exempt-ops: false
+  # How often to recalculate total server money supply (minutes)
+  supply-scan-interval-minutes: 15
+  # Retain detailed balance snapshots for this many hours
+  snapshot-retention-hours: 48
+
+discord:
+  # Optional Discord webhook URL for real-time spike alerts (leave blank to disable)
+  webhook-url: ""
+  alert-only-critical: false
